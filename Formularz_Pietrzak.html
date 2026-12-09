@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="utf-8">
+    <title> Formularz - Ankieta filmowa </title>
+</head>
+<body bgcolor="#B0E0E6">
+
+<center><h1> Formularz - Ankieta filmowa </h1></center>
+
+<form enctype="text/plain" action="mailto:mkryniew@ids.gda.pl?subject=Pietrzak" subject="Pietrzak" method="Post">
+<center>
+<TABLE>
+    <TR height="500">
+
+        <!-- LEWA KOLUMNA: pytania 1-6 -->
+        <TD width="500" valign="top">
+            <b>1. Imię i Nazwisko</b> &nbsp; <input name="imie_nazwisko" size="22">
+            <br><br>
+            <b>2. Adres E-mail</b> &nbsp; <input type="email" name="email" size="22">
+            <br><br>
+
+            <b>3. Ulubiony Dyrektor?</b>
+            <br>
+            <input type="checkbox" name="dyrektor" value="Nolan"> Christopher Nolan
+            <br>
+            <input type="checkbox" name="dyrektor" value="Tarantino"> Quentin Tarantino
+            <br>
+            <input type="checkbox" name="dyrektor" value="Kubrick"> Stanley Kubrick
+            <br><br>
+
+            <b>4. Chciałbyś kiedyś być Aktorem?</b>
+            <br>
+            <input type="checkbox" name="aktor" value="tak"> TAK &nbsp; &nbsp;
+            <input type="checkbox" name="aktor" value="nie"> NIE &nbsp; &nbsp;
+            <input type="checkbox" name="aktor" value="nie wiem"> NIE WIEM
+            <br><br>
+
+            <b>5. Ulubiony Gatunek filmowy?</b>
+            <br>
+            <select name="gatunek">
+                <option value="horror" selected>Horror</option>
+                <option value="scifi">Sci-fi</option>
+                <option value="dramat">Dramat</option>
+                <option value="komedia">Komedia</option>
+            </select>
+            <br><br>
+
+            <b>6. Gdzie oglądasz filmy?</b>
+            <br>
+            <input type="checkbox" name="gdzie" value="Netflix"> Netflix
+            <br>
+            <input type="checkbox" name="gdzie" value="HBO"> HBO
+            <br>
+            <input type="checkbox" name="gdzie" value="Prime Video"> Prime Video
+            <br>
+            <input type="checkbox" name="gdzie" value="Disney+"> Disney+
+        </TD>
+
+        <!-- PRAWA KOLUMNA: pytania 7-9 i hasło -->
+        <TD width="500" valign="top">
+            <b>7. Kiedy oglądasz filmy?</b>
+            <br>
+            <input type="radio" name="kiedy" value="po pracy/szkole"> Po pracy/szkole
+            <br>
+            <input type="radio" name="kiedy" value="w dni wolne"> W dni wolne
+            <br>
+            <input type="radio" name="kiedy" value="wieczorem"> Wieczorem
+            <br><br>
+
+            <b>8. Jak bardzo lubisz oglądać filmy<br>w skali od 1-5?</b>
+            <br>
+            <select name="skala">
+                <option value="1" selected>1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+            <br><br>
+
+            <b>9. Napisz jaki jest twój ulubiony film i dlaczego</b>
+            <br>
+            <textarea name="ulubiony_film" cols="40" rows="6"></textarea>
+            <button type="button" onclick="alert('Dziękujemy za Twoją opinię!')">Wyślij</button>
+            <br><br>
+
+            <b>Hasło informujące do wysłania ankiety</b>
+            <br>
+            <input type="password" name="haslo" size="12" maxlength="10">
+        </TD>
+
+    </TR>
+    <TR height="100">
+        <TD align="center">
+            <input type="submit" value="WYŚLIJ" style="height:60px; width:200px">
+        </TD>
+        <TD align="center">
+            <input type="reset" value="CZYŚĆ" style="height:60px; width:200px">
+        </TD>
+    </TR>
+</TABLE>
+</center>
+</form>
+
+<p align="right"><b>Pietrzak 2KP/1</b></p>
+<p><a href="index.html">Wróć</a></p>
+
+</body>
+</html>
